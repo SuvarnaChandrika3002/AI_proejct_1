@@ -1,4 +1,3 @@
-"# My Python Project" 
 #  AI River Crossing Puzzle Solver
 
 **Depth-First Search (DFS) | State Space Search | Python**
